@@ -1,0 +1,60 @@
+name: community_mobile_app
+description: A community engagement mobile application for constituents.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  http: ^1.2.0                  # Added for API calls
+  table_calendar: ^3.0.9
+  shared_preferences: ^2.5.5
+  url_launcher: ^6.3.2
+  firebase_core: ^4.4.0
+  firebase_auth: ^6.1.4
+  firebase_messaging: ^16.1.3
+  web_socket_channel: ^2.4.0
+  video_player: ^2.11.1
+  image_picker: ^1.2.1
+  app_links: ^7.0.0
+  path_provider: ^2.1.5
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  # NOTE: assets/images/logo.png was referenced here but wasn't included in
+  # the exported project, so it's been removed to avoid a missing-asset
+  # build error. Add it back (and the assets/images/ folder) once you have
+  # the real logo file, then re-add the "assets:" list here.
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/logo.png"
+  min_sdk_android: 21
+  web:
+    generate: false
+
+flutter_native_splash:
+  color: "#ffffff"
+  image: assets/images/logo.png
+  android_gravity: center           # center the logo on Android <12
+  ios_content_mode: scaleAspectFit  # scale to fit properly on iOS
+  android: true
+  ios: true
+  android_12:
+    color: "#ffffff"
+    image: assets/images/logo.png
+    icon_background_color: "#ffffff"
